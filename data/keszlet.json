@@ -1,5 +1,5 @@
 {
-    "lastUpdated": "2026.12.01. 09:41",
+    "lastUpdated": "2026.12.01. 13:24",
     "products": [
         {
             "nev": "1327 kszürke POC nadrág 24",
@@ -2839,7 +2839,7 @@
         {
             "nev": "1751 skék POC nadrág 25",
             "cikkszam": "JP100574N0P025SKÉ",
-            "keszlet": -2
+            "keszlet": 0
         },
         {
             "nev": "1751 skék POC nadrág 26",
@@ -2899,7 +2899,7 @@
         {
             "nev": "1751 skék POC zakó 25",
             "cikkszam": "JP100574Z0P025SKÉ",
-            "keszlet": 0
+            "keszlet": 1
         },
         {
             "nev": "1751 skék POC zakó 26",
@@ -2959,47 +2959,47 @@
         {
             "nev": "1751 skék POC öltöny 25",
             "cikkszam": "JP100574Ö0P025SKÉ",
-            "keszlet": 24
+            "keszlet": 18
         },
         {
             "nev": "1751 skék POC öltöny 26",
             "cikkszam": "JP100574Ö0P026SKÉ",
-            "keszlet": 40
+            "keszlet": 28
         },
         {
             "nev": "1751 skék POC öltöny 27",
             "cikkszam": "JP100574Ö0P027SKÉ",
-            "keszlet": 29
+            "keszlet": 11
         },
         {
             "nev": "1751 skék POC öltöny 28",
             "cikkszam": "JP100574Ö0P028SKÉ",
-            "keszlet": 12
+            "keszlet": 11
         },
         {
             "nev": "1751 skék POC öltöny 29",
             "cikkszam": "JP100574Ö0P029SKÉ",
-            "keszlet": 16
+            "keszlet": 12
         },
         {
             "nev": "1751 skék POC öltöny 30",
             "cikkszam": "JP100574Ö0P030SKÉ",
-            "keszlet": 30
+            "keszlet": 20
         },
         {
             "nev": "1751 skék POC öltöny 31",
             "cikkszam": "JP100574Ö0P031SKÉ",
-            "keszlet": 40
+            "keszlet": 20
         },
         {
             "nev": "1751 skék POC öltöny 32",
             "cikkszam": "JP100574Ö0P032SKÉ",
-            "keszlet": 36
+            "keszlet": 12
         },
         {
             "nev": "1751 skék POC öltöny 33",
             "cikkszam": "JP100574Ö0P033SKÉ",
-            "keszlet": 33
+            "keszlet": 17
         },
         {
             "nev": "1751 skék POC öltöny 34",
@@ -3024,7 +3024,7 @@
         {
             "nev": "1751 skék REG nadrág 52",
             "cikkszam": "JP100574N0R052SKÉ",
-            "keszlet": -1
+            "keszlet": 0
         },
         {
             "nev": "1751 skék REG nadrág 54",
@@ -3039,7 +3039,7 @@
         {
             "nev": "1751 skék REG nadrág 58",
             "cikkszam": "JP100574N0R058SKÉ",
-            "keszlet": 18
+            "keszlet": 16
         },
         {
             "nev": "1751 skék REG nadrág 60",
@@ -3144,7 +3144,7 @@
         {
             "nev": "1751 skék REG öltöny 52",
             "cikkszam": "JP100574Ö0R052SKÉ",
-            "keszlet": 15
+            "keszlet": 14
         },
         {
             "nev": "1751 skék REG öltöny 54",
@@ -3279,12 +3279,12 @@
         {
             "nev": "1751 skék slim L nadrág 50",
             "cikkszam": "JP100574N0L050SKÉ",
-            "keszlet": 1
+            "keszlet": 0
         },
         {
             "nev": "1751 skék slim L nadrág 52",
             "cikkszam": "JP100574N0L052SKÉ",
-            "keszlet": 1
+            "keszlet": 0
         },
         {
             "nev": "1751 skék slim L nadrág 54",
@@ -3294,7 +3294,7 @@
         {
             "nev": "1751 skék slim L nadrág 56",
             "cikkszam": "JP100574N0L056SKÉ",
-            "keszlet": 2
+            "keszlet": 1
         },
         {
             "nev": "1751 skék slim L nadrág 58",
@@ -3464,7 +3464,7 @@
         {
             "nev": "1751 skék slim L öltöny 52",
             "cikkszam": "JP100574Ö0L052SKÉ",
-            "keszlet": 6
+            "keszlet": 7
         },
         {
             "nev": "1751 skék slim L öltöny 54",
@@ -3574,7 +3574,7 @@
         {
             "nev": "1751 skék slim M nadrág 48",
             "cikkszam": "JP100574N0M048SKÉ",
-            "keszlet": 8
+            "keszlet": 7
         },
         {
             "nev": "1751 skék slim M nadrág 50",
@@ -3754,7 +3754,7 @@
         {
             "nev": "1751 skék slim M öltöny 48",
             "cikkszam": "JP100574Ö0M048SKÉ",
-            "keszlet": 26
+            "keszlet": 27
         },
         {
             "nev": "1751 skék slim M öltöny 50",
@@ -3769,7 +3769,7 @@
         {
             "nev": "1751 skék slim M öltöny 54",
             "cikkszam": "JP100574Ö0M054SKÉ",
-            "keszlet": 11
+            "keszlet": 10
         },
         {
             "nev": "1751 skék slim M öltöny 56",
@@ -3864,12 +3864,12 @@
         {
             "nev": "1751 skék slim XL nadrág 94",
             "cikkszam": "JP100574NXL094SKÉ",
-            "keszlet": 19
+            "keszlet": 20
         },
         {
             "nev": "1751 skék slim XL nadrág 98",
             "cikkszam": "JP100574NXL098SKÉ",
-            "keszlet": 10
+            "keszlet": 9
         },
         {
             "nev": "1751 skék slim XL nadrág 102",
@@ -3884,12 +3884,12 @@
         {
             "nev": "1751 skék slim XL nadrág 110",
             "cikkszam": "JP100574NXL110SKÉ",
-            "keszlet": 7
+            "keszlet": 6
         },
         {
             "nev": "1751 skék slim XL nadrág 114",
             "cikkszam": "JP100574NXL114SKÉ",
-            "keszlet": 4
+            "keszlet": 3
         },
         {
             "nev": "1751 skék slim XL nadrág 118",
@@ -4019,7 +4019,7 @@
         {
             "nev": "1751 skék slim XL öltöny 98",
             "cikkszam": "JP100574ÖXL098SKÉ",
-            "keszlet": 18
+            "keszlet": 19
         },
         {
             "nev": "1751 skék slim XL öltöny 102",
@@ -4029,7 +4029,7 @@
         {
             "nev": "1751 skék slim XL öltöny 106",
             "cikkszam": "JP100574ÖXL106SKÉ",
-            "keszlet": 21
+            "keszlet": 26
         },
         {
             "nev": "1751 skék slim XL öltöny 110",
